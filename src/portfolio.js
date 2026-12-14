@@ -339,7 +339,7 @@ const certifications = {
       certificate_link:
         "https://coursera.org/share/3d3a86d67138fd1f5fa6e3d5baf16922",
       alt_name: "deeplearning.ai",
-      color_code: "#00000099",
+      color_code: "#F8BBD099",
     },
     {
       title: "AWS Fundamentals",
@@ -347,8 +347,8 @@ const certifications = {
       logo_path: "aws_logo.png",
       certificate_link:
         "https://coursera.org/share/1bf924167ca1a18201e711bcedb94996",
-      alt_name: "Google",
-      color_code: "#0C9D5899",
+      alt_name: "Aws",
+      color_code: "#FFC1079",
     },
     {
       title: "Cybersecurity Professional Certificate",
