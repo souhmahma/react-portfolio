@@ -304,14 +304,24 @@ const certifications = {
         "https://coursera.org/share/6f7cde054e1ee191205d547d14ffd7f5",
       alt_name: "META",
       color_code: "#1fc1bc",
-    },{
-      title: "Agile with Atlassian Jira",
+    },
+    {
+      title: "Problem Solving (Intermediate) Certificate",
       subtitle: "",
-      logo_path: "jira_logo.png",
+      logo_path: "hackerrank-logo.png",
       certificate_link:
-        "https://coursera.org/share/8a7eefe76f4b56d2617b877bfc8b0f42",
-      alt_name: "JIRA",
-      color_code: "#1f70c1",
+        "https://www.hackerrank.com/certificates/fb49cc7cbdf1",
+      alt_name: "Hacker Rank",
+      color_code: "#1fc170",
+    },
+    {
+      title: "Problem Solving (Basic) Certificate",
+      subtitle: "",
+      logo_path: "hackerrank-logo.png",
+      certificate_link:
+        "https://www.hackerrank.com/certificates/b6d81d372d99",
+      alt_name: "Hacker Rank",
+      color_code: "#1fc170",
     },
     {
       title: "IBM AI Professional Certificate",
@@ -348,6 +358,15 @@ const certifications = {
         "https://coursera.org/share/72d737c44359f2d06da46b98433cb5cc",
       alt_name: "IBM",
       color_code: "#1F70C199",
+    },
+    {
+      title: "Agile with Atlassian Jira",
+      subtitle: "",
+      logo_path: "jira_logo.png",
+      certificate_link:
+        "https://coursera.org/share/8a7eefe76f4b56d2617b877bfc8b0f42",
+      alt_name: "JIRA",
+      color_code: "#1f70c1",
     }
   ],
 };
