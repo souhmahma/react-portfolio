@@ -18,9 +18,9 @@ const seo = {
 const greeting = {
   title: "Souhail Hmahma",
   logo_name: "SouhailHmahma",
-  nickname: "Full Stack Engineer",
+  nickname: "Software Engineer",
   subTitle:
-    "Full Stack Engineer passionate about modern web applications and artificial intelligence. I design robust and scalable solutions combining performance, clean code, and intelligent data processing.",
+    "Software Engineer passionate about modern web applications and artificial intelligence. I design robust and scalable solutions combining performance, clean code, and intelligent data processing.",
   resumeLink:
     "https://drive.google.com/file/d/16wia-t7stoPE43VKSCXKZz5i_ayrXAdM/view?usp=sharing",
   portfolio_repository: "https://github.com/souhmahma/react-portfolio",
